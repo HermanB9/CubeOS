@@ -1,0 +1,15 @@
+CubeOS v2.5.0  |  ESP32-S3-Touch-AMOLED-2.16
+An independent adaptation of Waveshare's factory example.
+https://github.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.16
+Upstream revision 73a358142681e2aca20a8d7f566864ae3ea98ef2
+
+CubeOS adds a clock and launcher, workstation, local and remote telemetry,
+games, a desktop simulator, a training demo and packaging tools. Changes
+to the factory entry point, build files, defaults, ButtonTest, Gallery,
+Motion, audio_session and rtc_service are marked in the source.
+Three stock MP3 recordings are excluded.
+The Brookesia runtime has been relocated. Documentation and example
+test applications from its upstream tree are omitted.
+Original copyright and license notices remain with the corresponding
+sources. See THIRD_PARTY.md for components and separate terms.
+No endorsement by Waveshare or Espressif is implied.
